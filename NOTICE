@@ -1,0 +1,16 @@
+rime-ice-neural-rerank
+Copyright 2026 lakebodhi
+
+This product includes the pinyin-ime-reranker-4M weights from
+metasequoiaime/chinese-ime-lm (also published as msime/pinyin-ime-reranker-4M).
+The weights are licensed under Apache-2.0.
+
+Model file:
+  models/sentence-model.safetensors
+  sha256 86ac529510cb3b4968a5e6ade83ec8080f5b34a0a681e75c362accbbd387d1c1
+
+Attribution retained from the weight file:
+  Trained on the Chinese portion of C4 (ODC-BY, https://huggingface.co/datasets/allenai/c4)
+  and LCCC (MIT, https://github.com/thu-coai/CDial-GPT).
+
+This package does not include rime-ice itself. 雾凇拼音 remains under its own license.

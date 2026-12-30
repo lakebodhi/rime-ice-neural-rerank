@@ -1,0 +1,6 @@
+# 把下面这段合并进 Rime 用户目录的 rime_ice.custom.yaml
+# 如果文件里已经有 patch:，只追加 engine/filters/+ 这一项即可。
+patch:
+  translator/max_sentences: 5
+  engine/filters/+:
+    - lua_filter@*neural_rerank
